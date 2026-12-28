@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://overgrow.jp/"><img src="https://overgrow.jp/assets/imgs/og.png" alt="overgrow; overcome" width="90%"></a>
+<a href="https://overgrow.jp/"><img src="https://overgrow.jp/assets/imgs/og.png" alt="overgrow; overcome" width="99%"></a>
 </p>
 
 <p align="center">
@@ -10,12 +10,12 @@
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/zERC20-111111" alt="zERC20">
-<img src="https://img.shields.io/badge/JPYC-0066FF" alt="JPYC">
-<img src="https://img.shields.io/badge/USDC-2775CA" alt="USDC">
+<a href="https://zerc20.io/"><img src="https://img.shields.io/badge/zERC20-111111" alt="zERC20"></a>
+<a href="https://jpyc.co.jp/"><img src="https://img.shields.io/badge/JPYC-0066FF" alt="JPYC"></a>
+<a href="https://www.circle.com/usdc"><img src="https://img.shields.io/badge/USDC-2775CA" alt="USDC"></a>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Time-%40beat-black" alt="Time: @beat">
-<img src="https://img.shields.io/badge/Still-Human-ff69b4" alt="Still Human">
+<a href="https://www.swatch.com/ja-jp/internet-time.html"><img src="https://img.shields.io/badge/Time-%40beat-black" alt="Time: @beat"></a>
+<a href="https://x.com/privoawe"><img src="https://img.shields.io/badge/Still-Human-ff69b4" alt="Still Human"></a>
 </p>
