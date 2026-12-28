@@ -10,7 +10,13 @@
 </p>
 
 <p align="center">
-<a href="https://zerc20.io/"><img src="https://img.shields.io/badge/zERC20-111111" alt="zERC20"></a>
+<a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OGOC-Codex-0F766E" alt="OGOC Codex"></a>
+<a href="https://hermesagent.com/"><img src="https://img.shields.io/badge/Hermes-A75416" alt="Hermes"></a>
+<a href="https://venice.ai/"><img src="https://img.shields.io/badge/Venice-363650" alt="Venice"></a>
+</p>
+
+<p align="center">
+<a href="https://zerc20.io/"><img src="https://img.shields.io/badge/zERC20-6953DB" alt="zERC20"></a>
 <a href="https://jpyc.co.jp/"><img src="https://img.shields.io/badge/JPYC-0066FF" alt="JPYC"></a>
 <a href="https://www.circle.com/usdc"><img src="https://img.shields.io/badge/USDC-2775CA" alt="USDC"></a>
 </p>
