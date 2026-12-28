@@ -10,9 +10,10 @@
 </p>
 
 <p align="center">
-<a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OGOC-Codex-0F766E" alt="OGOC Codex"></a>
+<a href="https://openai.com/codex/"><img src="https://img.shields.io/badge/OG%3BOC-Codex-0F766E" alt="OG;OC Codex"></a>
 <a href="https://hermesagent.com/"><img src="https://img.shields.io/badge/Hermes-A75416" alt="Hermes"></a>
 <a href="https://venice.ai/"><img src="https://img.shields.io/badge/Venice-363650" alt="Venice"></a>
+<img src="https://img.shields.io/badge/Mordred-912F50" alt="Mordred">
 </p>
 
 <p align="center">
