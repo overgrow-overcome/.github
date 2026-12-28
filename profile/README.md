@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://overgrow.jp/" target="_blank" rel="noopener noreferrer"><img src="https://overgrow.jp/assets/imgs/og.png" alt="overgrow; overcome" width="99%"></a>
+<a href="https://overgrow.jp/" target="_blank" rel="noopener noreferrer"><img src="https://overgrow.jp/assets/imgs/oghub.png" alt="overgrow; overcome" width="100%"></a>
 </p>
 
 <p align="center">
